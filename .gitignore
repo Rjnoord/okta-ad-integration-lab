@@ -1,0 +1,9 @@
+# Keep macOS metadata out of the repo.
+.DS_Store
+
+# Do not commit secrets or raw exports.
+*.env
+*.local
+*.csv
+*.json
+*.log
